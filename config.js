@@ -1,7 +1,7 @@
 /* Konfigurasi DonatJS SSO (data saja): portal satu pintu untuk aplikasi lembaga.
    appAkses = peran, menu per peran, kepemilikan data, delegasi. */
 // backend: DonatJS API (dibaca api.js)
-var appApi = {"url": "https://api.cenil.id", "db": "sso"};
+var appApi = {"url": "https://api.piawai.id", "db": "sso"};
 
 var appInfo = {
   "nama": "DonatJS SSO",
@@ -80,8 +80,8 @@ var profilPublik = {
 // SSO: slug terdaftar -> aplikasi. Alamat login: ?auth/login/<slug>. slug = app = kode di tabel aplikasi = nama database.
 var appSso = {
   "klien": {
-    "akademi": {"app": "akademi", "url": "https://akademi.cenil.id/"},
-    "niaga": {"app": "niaga", "url": "https://niaga.cenil.id/"}
+    "akademi": {"app": "akademi", "url": "https://akademi.piawai.id/"},
+    "niaga": {"app": "niaga", "url": "https://niaga.piawai.id/"}
   },
   "tunggu": 600000,
   "umur": 60000
